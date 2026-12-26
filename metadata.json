@@ -1,0 +1,6 @@
+{
+  "name": "Celbox",
+  "description": "A 2D cartoon animation studio and comic strip maker with frame-by-frame drawing, onion skinning, speech bubbles, stamps, and instant GIF, WebM, and comic page export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

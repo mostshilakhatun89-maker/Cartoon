@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #ffffff;
+  --color-desk: #f6f5f1;
+  --color-desk-deep: #edeae2;
+  --color-line: #e2dfd7;
+  --color-ink: #181816;
+  --color-ink-muted: #66635b;
+  --color-pencil: #d94330;
+  --color-pencil-hover: #be3726;
+  --color-onion-prev: #2b7fff;
+  --color-onion-next: #e24a38;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-desk);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.studio-desk-bg {
+  background-color: #f2f0ea;
+  background-image: radial-gradient(#d8d4ca 0.9px, transparent 0.9px);
+  background-size: 20px 20px;
+}
+
+.checker-bg {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(45deg, #f3f2ee 25%, transparent 25%),
+    linear-gradient(-45deg, #f3f2ee 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #f3f2ee 75%),
+    linear-gradient(-45deg, transparent 75%, #f3f2ee 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 7px;
+  width: 7px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #d3cfc6;
+  border-radius: 9999px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #b7b2a6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
